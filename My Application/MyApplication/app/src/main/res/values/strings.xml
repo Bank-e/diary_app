@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="sour_note">SOUR note logo</string>
+    <string name="back_button">back button</string>
+    <string name="go_login">go to login page</string>
+
+    <string name="welcome_text">A cozy corner for dreams and thoughts Cherish your soul, one note at a time</string>
+    <string name="Username">Username</string>
+    <string name="EnterUsername">Enter Username</string>
+
+    <string name="Password">Password</string>
+    <string name="EnterPassword">Enter Password</string>
+    <string name="ViewPassword">Menu View Password</string>
+
+    <string name="SIGN_IN">SIGN IN</string>
+    <string name="sign_in_with">or sign in with</string>
+    <string name="with_Google">Continue with Google</string>
+    <string name="with_Facebook">Continue with Facebook</string>
+    <string name="with_LINE">Continue with LINE</string>
+    <string name="go_to_SIGN_UP">Don\'t have an account? SIGN UP</string>
+
+    <string name="Create_account">Create your account</string>
+    <string name="name_signup">Name (Username)</string>
+    <string name="Email_signup">Email</string>
+    <string name="Confirm_Password">Confirm Password</string>
+    <string name="terms_and_policy">I understand the terms &amp; policy</string>
+    <string name="SIGN_UP">SIGN UP</string>
+    <string name="go_to_SIGN_IN">Have an account? SIGN IN</string>
+
+    <string name="cup_cake_image">cup_cake_image</string>
+    <string name="Born_ask">Born on a lucky day?</string>
+    <string name="Born_after_ask">Let\'s keep that light alive</string>
+    <string name="Birth_text">Date of Birth: </string>
+    <string name="Date">DD/MM/YYYY</string>
+    <string name="calendar">calendar</string>
+    <string name="Done">Done</string>
+</resources>
